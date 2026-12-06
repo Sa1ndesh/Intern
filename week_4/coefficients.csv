@@ -1,0 +1,14 @@
+feature,coefficient
+num__Age,-0.10328173
+num__YearsAtCompany,-0.13796429
+num__MonthlyIncome,-0.04038524
+num__JobSatisfaction,-0.47419060
+num__PerformanceRating,-0.10425064
+cat__Department_finance,0.12884825
+cat__Department_hr,0.11989737
+cat__Department_it,0.21568407
+cat__Department_operations,-0.17920197
+cat__Department_sales,0.18048263
+cat__Department_unknown,-0.46714024
+cat__OverTime_no,-0.59337546
+cat__OverTime_yes,0.59194557

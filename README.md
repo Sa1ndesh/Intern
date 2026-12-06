@@ -30,3 +30,11 @@ Synthetic relationships are designed, not observed. Unknown departments remain U
 ## Week 2: Statistical analysis
 
 See the [Week 2 folder](week_2/) for the reproducible analysis, Word report, Excel workbook, and figures.
+
+## Week 3: Data visualization and reporting
+
+See the [Week 3 folder](week_3/) for the HR dashboard, charts, and report.
+
+## Week 4: HR metrics and predictive analytics
+
+See the [Week 4 folder](week_4/) for the attrition models, reproducible evaluation, and final report.

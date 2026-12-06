@@ -1,0 +1,98 @@
+{
+  "data_sha256": "8383107e87d0931ec362f633f0e9a450fd7807e203aba1e322948ee8ab6e038e",
+  "seed": 42,
+  "raw_rows": 1015,
+  "exact_duplicate_rows_removed": 15,
+  "unique_employees": 1000,
+  "train_rows": 800,
+  "train_positives": 106,
+  "test_rows": 200,
+  "test_positives": 27,
+  "numeric_train_medians": {
+    "Age": 41.0,
+    "YearsAtCompany": 8.0,
+    "MonthlyIncome": 75914.765,
+    "JobSatisfaction": 3.0,
+    "PerformanceRating": 3.0
+  },
+  "features": [
+    "Age",
+    "YearsAtCompany",
+    "MonthlyIncome",
+    "JobSatisfaction",
+    "PerformanceRating",
+    "Department",
+    "OverTime"
+  ],
+  "train_cross_validation": {
+    "n_folds": 5,
+    "roc_auc": {
+      "mean": 0.6714324982701585,
+      "sd": 0.0814031874051094
+    },
+    "average_precision": {
+      "mean": 0.307162305940031,
+      "sd": 0.13484134053285102
+    }
+  },
+  "threshold_selection": {
+    "method": "Highest threshold with at least 70% training out-of-fold recall",
+    "threshold": 0.103632325414549,
+    "train_oof_recall": 0.7075471698113207,
+    "train_oof_precision": 0.17942583732057416
+  },
+  "dummy_class_prior": {
+    "threshold": 0.5,
+    "accuracy": 0.865,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "average_precision": 0.135,
+    "brier_loss": 0.11678125000000002,
+    "confusion": {
+      "TN": 173,
+      "FP": 0,
+      "FN": 27,
+      "TP": 0
+    }
+  },
+  "logistic": {
+    "threshold": 0.5,
+    "accuracy": 0.865,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1": 0.0,
+    "roc_auc": 0.6964247484478698,
+    "average_precision": 0.2522288547083881,
+    "brier_loss": 0.11243789066996188,
+    "confusion": {
+      "TN": 173,
+      "FP": 0,
+      "FN": 27,
+      "TP": 0
+    }
+  },
+  "logistic_training_threshold": {
+    "threshold": 0.103632325414549,
+    "accuracy": 0.575,
+    "balanced_accuracy": 0.6605651894669236,
+    "precision": 0.21,
+    "recall": 0.7777777777777778,
+    "specificity": 0.5433526011560693,
+    "f1": 0.33070866141732286,
+    "roc_auc": 0.6964247484478698,
+    "average_precision": 0.2522288547083881,
+    "brier_loss": 0.11243789066996188,
+    "confusion": {
+      "TN": 94,
+      "FP": 79,
+      "FN": 6,
+      "TP": 21
+    }
+  }
+}
