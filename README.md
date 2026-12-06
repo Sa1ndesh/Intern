@@ -26,3 +26,7 @@ Run all notebook cells. The script overwrites generated CSV and audit files dete
 
 ## Limitations
 Synthetic relationships are designed, not observed. Unknown departments remain Unknown. Median imputation can distort distributions. For Week 4 split raw records by employee before fitting preprocessing on training data only. Do not use this project for actual employment decisions.
+
+## Week 2: Statistical analysis
+
+See the [Week 2 folder](week_2/) for the reproducible analysis, Word report, Excel workbook, and figures.

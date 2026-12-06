@@ -1,0 +1,327 @@
+{
+  "overview": {
+    "employees": 1000,
+    "departures": 133,
+    "attrition_pct": 13.3,
+    "missing_cells": 0,
+    "duplicate_ids": 0,
+    "income_lower_fence": 10069.915000000015,
+    "income_upper_fence": 144492.41499999998,
+    "income_flags": 0,
+    "min_overtime_expected": 38.836,
+    "significance_level": 0.05
+  },
+  "descriptive": [
+    {
+      "index": "Age",
+      "count": 1000.0,
+      "mean": 40.62,
+      "std": 11.484576417766,
+      "min": 21.0,
+      "25%": 30.75,
+      "median": 41.0,
+      "75%": 50.25,
+      "max": 60.0
+    },
+    {
+      "index": "MonthlyIncome",
+      "count": 1000.0,
+      "mean": 77338.49622999999,
+      "std": 23561.084210969013,
+      "min": 25224.32,
+      "25%": 60478.3525,
+      "median": 75914.765,
+      "75%": 94083.9775,
+      "max": 137819.4
+    },
+    {
+      "index": "YearsAtCompany",
+      "count": 1000.0,
+      "mean": 8.627,
+      "std": 5.545865814066,
+      "min": 0.0,
+      "25%": 4.0,
+      "median": 8.0,
+      "75%": 13.0,
+      "max": 20.0
+    },
+    {
+      "index": "JobSatisfaction",
+      "count": 1000.0,
+      "mean": 2.927,
+      "std": 1.424675647543,
+      "min": 1.0,
+      "25%": 2.0,
+      "median": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    {
+      "index": "PerformanceRating",
+      "count": 1000.0,
+      "mean": 3.009,
+      "std": 1.388829668407,
+      "min": 1.0,
+      "25%": 2.0,
+      "median": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    }
+  ],
+  "departments": [
+    {
+      "Department": "Sales",
+      "Employees": 211,
+      "Departures": 32,
+      "MedianIncomeINR": 76434.68,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 15.165876777251
+    },
+    {
+      "Department": "Finance",
+      "Employees": 193,
+      "Departures": 26,
+      "MedianIncomeINR": 75914.765,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 13.471502590674
+    },
+    {
+      "Department": "HR",
+      "Employees": 189,
+      "Departures": 25,
+      "MedianIncomeINR": 75914.765,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 13.227513227513
+    },
+    {
+      "Department": "IT",
+      "Employees": 202,
+      "Departures": 26,
+      "MedianIncomeINR": 77388.82,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 12.871287128713
+    },
+    {
+      "Department": "Operations",
+      "Employees": 195,
+      "Departures": 23,
+      "MedianIncomeINR": 73496.62,
+      "MedianTenureYears": 7.0,
+      "AttritionPct": 11.794871794872
+    },
+    {
+      "Department": "Unknown",
+      "Employees": 10,
+      "Departures": 1,
+      "MedianIncomeINR": 73847.55,
+      "MedianTenureYears": 6.0,
+      "AttritionPct": 10.0
+    }
+  ],
+  "overtime": [
+    {
+      "OverTime": "No",
+      "Employees": 708,
+      "Departures": 67,
+      "MedianIncomeINR": 76420.98999999999,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 9.463276836158
+    },
+    {
+      "OverTime": "Yes",
+      "Employees": 292,
+      "Departures": 66,
+      "MedianIncomeINR": 73910.4,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 22.602739726027
+    }
+  ],
+  "hire_cohorts": [
+    {
+      "HireYear": 2005,
+      "Employees": 23,
+      "Departures": 1,
+      "MedianIncomeINR": 110810.74,
+      "MedianTenureYears": 20.0,
+      "AttritionPct": 4.347826086957
+    },
+    {
+      "HireYear": 2006,
+      "Employees": 24,
+      "Departures": 3,
+      "MedianIncomeINR": 116513.125,
+      "MedianTenureYears": 19.0,
+      "AttritionPct": 12.5
+    },
+    {
+      "HireYear": 2007,
+      "Employees": 30,
+      "Departures": 2,
+      "MedianIncomeINR": 110624.375,
+      "MedianTenureYears": 18.0,
+      "AttritionPct": 6.666666666667
+    },
+    {
+      "HireYear": 2008,
+      "Employees": 40,
+      "Departures": 5,
+      "MedianIncomeINR": 107349.39,
+      "MedianTenureYears": 17.0,
+      "AttritionPct": 12.5
+    },
+    {
+      "HireYear": 2009,
+      "Employees": 36,
+      "Departures": 3,
+      "MedianIncomeINR": 102960.475,
+      "MedianTenureYears": 16.0,
+      "AttritionPct": 8.333333333333
+    },
+    {
+      "HireYear": 2010,
+      "Employees": 38,
+      "Departures": 1,
+      "MedianIncomeINR": 93295.51,
+      "MedianTenureYears": 15.0,
+      "AttritionPct": 2.631578947368
+    },
+    {
+      "HireYear": 2011,
+      "Employees": 37,
+      "Departures": 2,
+      "MedianIncomeINR": 98975.46,
+      "MedianTenureYears": 14.0,
+      "AttritionPct": 5.405405405405
+    },
+    {
+      "HireYear": 2012,
+      "Employees": 38,
+      "Departures": 7,
+      "MedianIncomeINR": 90346.36,
+      "MedianTenureYears": 13.0,
+      "AttritionPct": 18.421052631579
+    },
+    {
+      "HireYear": 2013,
+      "Employees": 42,
+      "Departures": 4,
+      "MedianIncomeINR": 90912.93,
+      "MedianTenureYears": 12.0,
+      "AttritionPct": 9.52380952381
+    },
+    {
+      "HireYear": 2014,
+      "Employees": 41,
+      "Departures": 1,
+      "MedianIncomeINR": 92654.49,
+      "MedianTenureYears": 11.0,
+      "AttritionPct": 2.439024390244
+    },
+    {
+      "HireYear": 2015,
+      "Employees": 52,
+      "Departures": 9,
+      "MedianIncomeINR": 81905.59,
+      "MedianTenureYears": 10.0,
+      "AttritionPct": 17.307692307692
+    },
+    {
+      "HireYear": 2016,
+      "Employees": 58,
+      "Departures": 9,
+      "MedianIncomeINR": 77077.175,
+      "MedianTenureYears": 9.0,
+      "AttritionPct": 15.51724137931
+    },
+    {
+      "HireYear": 2017,
+      "Employees": 69,
+      "Departures": 9,
+      "MedianIncomeINR": 75914.765,
+      "MedianTenureYears": 8.0,
+      "AttritionPct": 13.04347826087
+    },
+    {
+      "HireYear": 2018,
+      "Employees": 63,
+      "Departures": 8,
+      "MedianIncomeINR": 68131.24,
+      "MedianTenureYears": 7.0,
+      "AttritionPct": 12.698412698413
+    },
+    {
+      "HireYear": 2019,
+      "Employees": 78,
+      "Departures": 14,
+      "MedianIncomeINR": 69889.79500000001,
+      "MedianTenureYears": 6.0,
+      "AttritionPct": 17.948717948718
+    },
+    {
+      "HireYear": 2020,
+      "Employees": 61,
+      "Departures": 15,
+      "MedianIncomeINR": 65502.78,
+      "MedianTenureYears": 5.0,
+      "AttritionPct": 24.590163934426
+    },
+    {
+      "HireYear": 2021,
+      "Employees": 52,
+      "Departures": 7,
+      "MedianIncomeINR": 60010.395000000004,
+      "MedianTenureYears": 4.0,
+      "AttritionPct": 13.461538461538
+    },
+    {
+      "HireYear": 2022,
+      "Employees": 70,
+      "Departures": 11,
+      "MedianIncomeINR": 58001.935,
+      "MedianTenureYears": 3.0,
+      "AttritionPct": 15.714285714286
+    },
+    {
+      "HireYear": 2023,
+      "Employees": 50,
+      "Departures": 9,
+      "MedianIncomeINR": 58009.615,
+      "MedianTenureYears": 2.0,
+      "AttritionPct": 18.0
+    },
+    {
+      "HireYear": 2024,
+      "Employees": 47,
+      "Departures": 7,
+      "MedianIncomeINR": 50289.61,
+      "MedianTenureYears": 1.0,
+      "AttritionPct": 14.893617021277
+    },
+    {
+      "HireYear": 2025,
+      "Employees": 51,
+      "Departures": 6,
+      "MedianIncomeINR": 45180.62,
+      "MedianTenureYears": 0.0,
+      "AttritionPct": 11.764705882353
+    }
+  ],
+  "tests": [
+    {
+      "Question": "Overtime versus attrition",
+      "Test": "Pearson chi-square",
+      "Statistic": 30.952846644328,
+      "PValueTwoSided": 2.6437e-08,
+      "Effect": 0.175934211125,
+      "EffectType": "Cramer's V"
+    },
+    {
+      "Question": "Performance rating versus job satisfaction",
+      "Test": "Spearman rank",
+      "Statistic": 0.02685130163,
+      "PValueTwoSided": 0.396324568692,
+      "Effect": 0.02685130163,
+      "EffectType": "Spearman rho"
+    }
+  ]
+}

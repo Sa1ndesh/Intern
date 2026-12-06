@@ -1,0 +1,2 @@
+employees,departures,attrition_pct,missing_cells,duplicate_ids,income_lower_fence,income_upper_fence,income_flags,min_overtime_expected,significance_level
+1000,133,13.3,0,0,10069.915000000015,144492.41499999998,0,38.836,0.05
