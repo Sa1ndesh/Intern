@@ -1,0 +1,19 @@
+{
+  "raw_rows": 1015,
+  "raw_missing": 30,
+  "duplicates_removed": 15,
+  "Age_invalid": 10,
+  "Age_imputed": 10,
+  "PerformanceRating_invalid": 10,
+  "PerformanceRating_imputed": 10,
+  "JobSatisfaction_invalid": 0,
+  "JobSatisfaction_imputed": 0,
+  "YearsAtCompany_invalid": 0,
+  "YearsAtCompany_imputed": 0,
+  "MonthlyIncome_invalid": 0,
+  "MonthlyIncome_imputed": 20,
+  "clean_rows": 1000,
+  "clean_missing": 0,
+  "unknown_department": 10,
+  "clean_duplicates": 0
+}
